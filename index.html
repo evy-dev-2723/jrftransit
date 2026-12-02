@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JRF Transit - Logistique en Guinée</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo JRF Transit" class="logo-img">
+                <span class="logo-text">JRF<span style="color: #F57C00;">-</span>T</span>
+            </a>
+                        <nav class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="about.html">A Propos</a>
+                <a href="services.html">Nos Services</a>
+                <a href="news.html">Actualités</a>
+                <a href="gallery.html">Galerie</a> <!-- LIGNE AJOUTÉE -->
+                <a href="location.html">Localisation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <select class="lang-selector">
+                    <option value="fr">FR</option>
+                    <option value="en">EN</option>
+                </select>
+                <a href="#suivi" class="btn btn-primary nav-btn">Suivre un colis</a>
+            </div>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Votre partenaire logistique<br>de confiance en <span class="highlight">Guinée</span></h1>
+            <p>Transit Maritime, Aérien et Terrestre. Nous gérons vos marchandises de bout en bout avec transparence et rapidité.</p>
+            
+            <div class="tracking-widget" id="suivi">
+                <h3>Où est mon colis ?</h3>
+                <form class="tracking-form" id="trackingForm">
+                    <input type="text" id="trackingInput" placeholder="Entrez votre numéro de suivi (ex: JRF123456)" required>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-search"></i> Suivre</button>
+                </form>
+                <div id="trackingResult" class="tracking-result"></div>
+            </div>
+            
+            <!-- Bouton corrigé pour être bien visible -->
+            <a href="#services" class="btn btn-hero-outline">Découvrir nos services</a>
+        </div>
+    </section>
+
+    <!-- ================= SECTION SERVICES ================= -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Solutions de Transport</h2>
+                <p>Une expertise complète pour vos besoins logistiques.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-ship"></i></div>
+                    <h3>Fret Maritime</h3>
+                    <p>Transport de conteneurs et de marchandises volumineuses par voie maritime, vers et depuis la Guinée.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-plane"></i></div>
+                    <h3>Fret Aérien</h3>
+                    <p>Solution rapide et sécurisée pour vos colis urgents ou sensibles. Idéal pour les livraisons express.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-truck"></i></div>
+                    <h3>Fret Routier</h3>
+                    <p>Distribution locale et régionale. Nous assurons le dernier kilomètre jusqu'à votre porte en toute sécurité.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION CHIFFRES CLÉS ================= -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>500+</h3>
+                <p>Colis livrés</p>
+            </div>
+            <div class="stat-item">
+                <h3>10</h3>
+                <p>Pays desservis</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Support client</p>
+            </div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>Suivi en temps réel</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION POURQUOI NOUS CHOISIR ================= -->
+    <section class="why-us-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pourquoi choisir JRF Transit ?</h2>
+                <p>Nous nous engageons à fournir un service fiable et transparent.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Suivi en temps réel</h4>
+                    <p>Suivez l'évolution de votre colis à chaque étape, de l'enlèvement à la livraison finale.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-file-signature"></i>
+                    <h4>Dédouanement rapide</h4>
+                    <p>Notre équipe locale s'occupe de toutes les formalités douanières pour éviter les retards.</p>
+                </div>
+                <!-- Modification ici -->
+                <div class="why-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h4>Paiements Sécurisés</h4>
+                    <p>Payez facilement par virement bancaire, chèque, ou via Orange Money et MTN Mobile Money.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-headset"></i>
+                    <h4>Équipe locale dédiée</h4>
+                    <p>Une équipe basée à Conakry, disponible pour vous accompagner et répondre à vos questions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION DERNIÈRES ACTUALITÉS ================= -->
+    <section class="news-preview-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dernières Actualités</h2>
+                <p>Restez informé des nouvelles de JRF Transit.</p>
+            </div>
+            <div class="news-grid-full">
+                <!-- Article 1 -->
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Port de Conakry" class="news-img">
+                    <div class="news-card-content">
+                        <span class="news-date"><i class="far fa-calendar-alt"></i> 15 Novembre 2024</span>
+                        <h2>Nouvelle liaison maritime directe vers l'Asie</h2>
+                        <p>JRF Transit est fier d'annoncer l'ouverture d'une nouvelle route maritime directe...</p>
+                        <a href="article.html?id=1" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <!-- Article 2 -->
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Avion cargo" class="news-img">
+                    <div class="news-card-content">
+                        <span class="news-date"><i class="far fa-calendar-alt"></i> 10 Novembre 2024</span>
+                        <h2>Partenariat stratégique avec une compagnie aérienne</h2>
+                        <p>Pour répondre à la demande croissante de livraisons express...</p>
+                        <a href="article.html?id=2" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <!-- Article 3 -->
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Conteneurs" class="news-img">
+                    <div class="news-card-content">
+                        <span class="news-date"><i class="far fa-calendar-alt"></i> 05 Novembre 2024</span>
+                        <h2>Modernisation de nos entrepôts à Conakry</h2>
+                        <p>La sécurité de vos marchandises est notre priorité...</p>
+                        <a href="article.html?id=3" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="news.html" class="btn btn-outline" style="color: var(--primary-blue); border-color: var(--primary-blue);">Voir toutes les actualités</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>JRF Transit</h3>
+                <p>Votre marchandise, notre priorité. Spécialiste du transit maritime, aérien et terrestre en Guinée.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="news.html">Actualités</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fas fa-envelope"></i> transit@jrftransit.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Almamya, Commune de Kaloum</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JRF Transit. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

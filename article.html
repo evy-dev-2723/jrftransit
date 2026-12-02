@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture d'article - JRF Transit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo JRF Transit" class="logo-img">
+                <span class="logo-text">JRF<span style="color: #F57C00;">-</span>T</span>
+            </a>
+                        <nav class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="about.html">A Propos</a>
+                <a href="services.html">Nos Services</a>
+                <a href="news.html">Actualités</a>
+                <a href="gallery.html">Galerie</a> <!-- LIGNE AJOUTÉE -->
+                <a href="location.html">Localisation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <select class="lang-selector">
+                    <option value="fr">FR</option>
+                    <option value="en">EN</option>
+                </select>
+                <a href="index.html#suivi" class="btn btn-primary nav-btn">Suivre un colis</a>
+            </div>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- ================= CONTENU DE L'ARTICLE ================= -->
+    <section class="article-section">
+        <div class="container article-container">
+            <!-- Bouton Retour -->
+            <a href="news.html" class="back-link"><i class="fas fa-arrow-left"></i> Retour aux actualités</a>
+            
+            <!-- L'image de l'article -->
+            <img id="articleImage" src="" alt="Image de l'article" class="article-hero-img">
+            
+            <!-- Le contenu -->
+            <div class="article-content">
+                <span id="articleDate" class="article-date"></span>
+                <h1 id="articleTitle"></h1>
+                <div id="articleBody" class="article-body-text"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>JRF Transit</h3>
+                <p>Votre marchandise, notre priorité. Spécialiste du transit maritime, aérien et terrestre en Guinée.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="news.html">Actualités</a></li>
+                </ul>
+            </div>
+           <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fas fa-envelope"></i> transit@jrftransit.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Almamya, Commune de Kaloum</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JRF Transit. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

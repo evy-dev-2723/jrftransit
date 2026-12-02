@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Localisation - JRF Transit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo JRF Transit" class="logo-img">
+                <span class="logo-text">JRF<span style="color: #F57C00;">-</span>T</span>
+            </a>
+                       <nav class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="about.html">A Propos</a>
+                <a href="services.html">Nos Services</a>
+                <a href="news.html">Actualités</a>
+                <a href="gallery.html">Galerie</a> <!-- LIGNE AJOUTÉE -->
+                <a href="location.html">Localisation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <select class="lang-selector">
+                    <option value="fr">FR</option>
+                    <option value="en">EN</option>
+                </select>
+                <a href="index.html#suivi" class="btn btn-primary nav-btn">Suivre un colis</a>
+            </div>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- ================= EN-TÊTE DE PAGE ================= -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Notre Localisation</h1>
+            <p>Venez nous rendre visite ou contactez-nous pour plus d'informations.</p>
+        </div>
+    </section>
+
+    <!-- ================= SECTION CARTE & INFOS ================= -->
+    <section class="location-section">
+        <div class="container location-grid">
+            
+            <!-- Colonne Infos -->
+            <div class="location-info">
+                <h2>Nos Bureaux à Conakry</h2>
+                <p>Nous sommes idéalement situés pour faciliter vos opérations logistiques.</p>
+                
+                                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4>Adresse</h4>
+                        <p>Almamya, Commune de Kaloum<br>Conakry, Guinée</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4>Téléphone</h4>
+                         <p>+224 662 609 546<br>+224 628 803 437<br>+224 622 065 009</p>
+                    </div>
+                    
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>transit@jrftransit.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <h4>Horaires</h4>
+                        <p>Lundi - Vendredi : 8h00 - 18h00<br>Samedi : 9h00 - 15h00 <br>Dimanche : 9h00 - 12h00</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne Carte (Google Maps) -->
+            <div class="location-map">
+                <!-- J'ai mis une carte centrée sur Conakry. Vous pourrez changer l'adresse exacte plus tard -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15748.258761151893!2d-13.67883885!3d9.509501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xf8c9b1778f4e6fb%3A0x6e5f7b8e0e6e6e6e!2sKaloum%2C%20Conakry!5e0!3m2!1sfr!2sgn!4v1600000000000!5m2!1sfr!2sgn" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0; min-height: 400px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>JRF Transit</h3>
+                <p>Votre marchandise, notre priorité. Spécialiste du transit maritime, aérien et terrestre en Guinée.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="news.html">Actualités</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fas fa-envelope"></i> transit@jrftransit.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Almamya, Commune de Kaloum</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JRF Transit. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - JRF Transit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo JRF Transit" class="logo-img">
+                <span class="logo-text">JRF<span style="color: #F57C00;">-</span>T</span>
+            </a>
+                        <nav class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="about.html">A Propos</a>
+                <a href="services.html">Nos Services</a>
+                <a href="news.html">Actualités</a>
+                <a href="gallery.html">Galerie</a> <!-- LIGNE AJOUTÉE -->
+                <a href="location.html">Localisation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <select class="lang-selector">
+                    <option value="fr">FR</option>
+                    <option value="en">EN</option>
+                </select>
+                <a href="index.html#suivi" class="btn btn-primary nav-btn">Suivre un colis</a>
+            </div>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- ================= EN-TÊTE DE PAGE ================= -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-Nous</h1>
+            <p>Notre équipe est à votre disposition pour répondre à toutes vos questions.</p>
+        </div>
+    </section>
+
+    <!-- ================= SECTION FORMULAIRE ================= -->
+    <section class="contact-section">
+        <div class="container contact-grid">
+            
+            <!-- Formulaire -->
+            <div class="contact-form-container">
+                <h2>Envoyez-nous un message</h2>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adresse Email</label>
+                        <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" placeholder="Demande de devis, information..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Décrivez votre besoin..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Envoyer le message</button>
+                </form>
+            </div>
+
+                        <!-- Infos de Contact Rapide -->
+            <div class="contact-info-box">
+                <h2>Informations de Contact</h2>
+                <p>Vous pouvez également nous joindre directement par téléphone ou par email.</p>
+                
+                <div class="contact-info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Téléphones</h4>
+                        <p>+224 662 609 546<br>+224 628 803 437<br>+224 622 065 009</p>
+                    </div>
+                </div>
+                
+                <div class="contact-info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>transit@jrftransit.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p>+224 628 803 437</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>JRF Transit</h3>
+                <p>Votre marchandise, notre priorité. Spécialiste du transit maritime, aérien et terrestre en Guinée.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="news.html">Actualités</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fas fa-envelope"></i> transit@jrftransit.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Almamya, Commune de Kaloum</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JRF Transit. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

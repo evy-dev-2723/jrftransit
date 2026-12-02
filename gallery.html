@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - JRF Transit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo JRF Transit" class="logo-img">
+                <span class="logo-text">JRF<span style="color: #F57C00;">-</span>T</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="about.html">A Propos</a>
+                <a href="services.html">Nos Services</a>
+                <a href="news.html">Actualités</a>
+                <a href="gallery.html" class="active">Galerie</a>
+                <a href="location.html">Localisation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <select class="lang-selector">
+                    <option value="fr">FR</option>
+                    <option value="en">EN</option>
+                </select>
+                <a href="index.html#suivi" class="btn btn-primary nav-btn">Suivre un colis</a>
+            </div>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- ================= EN-TÊTE DE PAGE ================= -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Notre Galerie</h1>
+            <p>Découvrez nos opérations sur le terrain et la satisfaction de nos clients.</p>
+        </div>
+    </section>
+
+    <!-- ================= GRILLE DE LA GALERIE ================= -->
+    <section class="gallery-section">
+        <div class="container">
+            
+            <!-- Boutons de filtres -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="operations">Opérations</button>
+                <button class="filter-btn" data-filter="clients">Clients</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Image 1 (Opération) -->
+                <div class="gallery-item" data-category="operations">
+                    <img src="https://images.unsplash.com/photo-1524522173746-f628baad3644?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Opération portuaire">
+                    <div class="gallery-overlay">
+                        <h4>Chargement de conteneurs</h4>
+                        <p>Port de Conakry</p>
+                    </div>
+                </div>
+                <!-- Image 2 (Opération) -->
+                <div class="gallery-item" data-category="operations">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Fret aérien">
+                    <div class="gallery-overlay">
+                        <h4>Préparation fret aérien</h4>
+                        <p>Aéroport de Conakry</p>
+                    </div>
+                </div>
+                <!-- Image 3 (Opération) -->
+                <div class="gallery-item" data-category="operations">
+                    <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Camion JRF Transit">
+                    <div class="gallery-overlay">
+                        <h4>Livraison dernier kilomètre</h4>
+                        <p>Conakry, Guinée</p>
+                    </div>
+                </div>
+                <!-- Image 4 (Opération) -->
+                <div class="gallery-item" data-category="operations">
+                    <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Conteneurs empilés">
+                    <div class="gallery-overlay">
+                        <h4>Stockage sécurisé</h4>
+                        <p>Entrepôt JRF Transit</p>
+                    </div>
+                </div>
+                <!-- Image 5 (Client) -->
+                <div class="gallery-item" data-category="clients">
+                    <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Équipe logistique">
+                    <div class="gallery-overlay">
+                        <h4>Notre équipe dédiée</h4>
+                        <p>Bureau de Kaloum</p>
+                    </div>
+                </div>
+                <!-- Image 6 (Client) -->
+                <div class="gallery-item" data-category="clients">
+                    <img src="https://images.unsplash.com/photo-1524522173746-f628baad3644?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Client satisfait">
+                    <div class="gallery-overlay">
+                        <h4>Client satisfait</h4>
+                        <p>Remise de marchandise</p>
+                    </div>
+                </div>
+                <!-- Image 7 (Opération) -->
+                <div class="gallery-item" data-category="operations">
+                    <img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dédouanement">
+                    <div class="gallery-overlay">
+                        <h4>Formalités douanières</h4>
+                        <p>Bureau des douanes</p>
+                    </div>
+                </div>
+                <!-- Image 8 (Client) -->
+                <div class="gallery-item" data-category="clients">
+                    <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Navire cargo">
+                    <div class="gallery-overlay">
+                        <h4>Arrivée d'un navire</h4>
+                        <p>Port Autonome de Conakry</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= LIGHTBOX (Fenêtre d'image en grand) ================= -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Image en grand">
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>JRF Transit</h3>
+                <p>Votre marchandise, notre priorité. Spécialiste du transit maritime, aérien et terrestre en Guinée.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="news.html">Actualités</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fas fa-envelope"></i> transit@jrftransit.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Almamya, Commune de Kaloum</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JRF Transit. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
